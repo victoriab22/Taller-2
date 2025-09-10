@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Ejercicio 2 ">
+    <meta name="keywords" content="HTML">
+    <meta name="author" content="Victoria Barrios">
+    <title>Ejercicio # 2</title>
+</head>
+<body>
+    <h3 align="center">CSS GRID — Temática Backend</h3>
+    <table border="1" width="100%">
+        <tr>
+            <td colspan="2" align="center">
+                <h2>Arquitectura y Prácticas de Backend</h2>
+                <p>Diseñar un backend sólido requiere <strong>seguridad</strong>, escalabilidad y buenas prácticas de mantenimiento. Este layout organiza un ejemplo de contenido técnico</p>
+            </td>
+        </tr>
+        <tr>
+         
+            <td width="15%" valign="top">
+                <p><strong>Side Bar — Roles</strong></p>
+                <ul>
+                    <li><strong>Backend Developer</strong></li>
+                    <li>DevOps / Platform Engineer</li>
+                    <li>Site Reliability Engineer (SRE)</li>
+                    <li>DBA / Data Engineer </li>
+                    <li>QA Automation</li>
+                </ul>
+                <p>Nota: antes recomendábamos <del>subir credenciales al repo.</del>
+                Ahora usamos <ins>gestores de secretos</ins> como <i>AWS Secrets Manager</i> o <i>Vault</i>.</p>
+            </td>
+
+            
+            <td width="85%">
+                <table border="1" width="100%">
+               
+                    <tr>
+                        <td colspan="2">
+                            <p><strong>Content 1 — Pipeline típico (OL)</strong></p>
+                            <ol>
+                                <li>Definir APIs (REST/GraphQL) y contratos versionados.</li>
+                                <li>Modelar dominio y persistencia (PostgreSQL, Redis).</li>
+                                <li>Implementar lógica con <strong>tests</strong> unitarios e integración.</li>
+                                <li>Contenerizar con Docker y publicar una imagen.</li>
+                                <li>Desplegar vía CI/CD en Kubernetes o servidores.</li>
+                                <li>Observar: logs, métricas y trazas distribuidas.</li>
+                            </ol>
+                            <p>Consejo: prioriza <i>idempotencia</i> y <strong>reintentos con backoff</strong> en integraciones externas</p>
+                        </td>
+                    </tr>
+                   
+                    <tr>
+                        <td width="50%">
+                            <p><strong>Content 2 — Buenas prácticas</strong></p>
+                            <ul>
+                                <li><strong>Validación</strong> y sanitización de entradas.</li>
+                                <li>Autenticación stateless(JWT/OIDC) y autorización basada en roles.</li>
+                                <li>Uso de migraciones para cambios de esquema.</li>
+                                <li>Patrones de resiliencia: circuit breaker, timeout, bulkhead.</li>
+                                <li>Política de errores clara: códigos HTTP y mensajes útiles.</li>
+                            </ul>
+                            <p>Migramos de una configuración <del>hardcodeada</del> a <ins>variables de entorno</ins> y <ins>archivos encriptados</ins></p>
+                        </td>
+                        <td width="50%">
+                            <p><strong>Content 3 — Glosario (DL)</strong></p>
+                            <dl>
+                                <dt><strong>API Gateway</strong></dt>
+                                <dd>Punto de entrada que aplica autenticación, rate-limit y enrutamiento.</dd>
+                                <dt><strong>ORM</strong></dt>
+                                <dd>Capa que mapea objetos a tablas.</dd>
+                                <dt><strong>Idempotencia</strong></dt>
+                                <dd>Repetir una operación produce el mismo resultado.</dd>
+                                <dt><strong>Observabilidad</strong></dt>
+                                <dd>Conjunto de logs, métricas y trazas para entender la ejecución.</dd>
+                            </dl>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <p>© 2025 Backend Demo — Cambios recientes: <ins>se habilitó mTLS</ins>, se retiró <del>HTTP básico.</del> mantén tu <strong>CI/CD</strong> y escaneos de seguridad</p> 
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+
